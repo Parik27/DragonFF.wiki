@@ -1,11 +1,11 @@
-== Getting the Plugin
+# Getting the Plugin
 
 There are two ways of getting the plugin
 
 1. **From Releases**: You can get the latest stable version of the script from the Releases tab. (provided there are any). Get the `.zip` file. 
 2. **Cloning the Repository**: If you clone the repository, you will have to create a .zip archive of the `gta` folder yourself. If you download it via GitHub's Clone Repository button, you will have to extract that file and create another archive from the gta folder. Alternatively you can just extract the gta folder to the plugins directory of Blender. (usually 2.79/scripts)
 
-== Installing the Plugin
+# Installing the Plugin
 
 ![](https://i.imgur.com/fGyXjuX.png)
 
