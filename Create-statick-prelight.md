@@ -38,7 +38,7 @@ Go to face selection mode.
 
 ![Go to face selection mode](https://imgur.com/gkopCBt.png)
 
-Select all faces (key **A**)
+Select all faces (key **A**).
 
 Choose the color to the faces.
 
