@@ -63,3 +63,23 @@ Now we need to bake the color to texture, this business function is engaged **Ba
 Now scroll to the bottom of the list, and find there **Bake**. In parameter Bake Type select the type **Diffuse**, and only include the **Color** button.
 
 ![Bake parametrs](https://imgur.com/RoZ3V1g.png)
+
+Click on the **Bake** button. After the procedure, our textures will be baked and recorded in the color map of the vertices.
+
+![](https://imgur.com/IYuwTo3.png)
+
+### Nightlight
+
+In the tab **Object Data → Vertex Colors** select the second item in the list (type of night lighting)
+
+![Select night col](https://imgur.com/Npoez99.png)
+
+And now in the **Vertex Paint** mode we do exactly the same as with daylight.
+
+I will paint the object in a darker color so that the object does not glow at night, and leave only the windows bright.
+
+![Night object](https://imgur.com/srZqYmd.png)
+
+Bake the textures in the same way as I showed above.
+
+After baking, you can export the model in the **.dff** format `File → Export → DragonFF DFF (.dff))` .
