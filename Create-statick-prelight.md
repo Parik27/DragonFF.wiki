@@ -7,18 +7,18 @@ Here the colors of the object's vertices are saved (“+” creates; “-” del
 1. Day light.
 2. Night light.
 
-![Example](https://imgur.com/W50w0wD)
+![Example](https://imgur.com/W50w0wD.png)
 
 **Note:** A strict order is observed here, the first is responsible for daylight, the second is for the night, and the name of the recorded peaks does not affect anything (in the screenshot I renamed them (_Day, Night_) for more understanding)!
 
 # Let's start!
 For example, I will show it on a simple model.
 
-![Test model](https://imgur.com/WMP5BMA)
+![Test model](https://imgur.com/WMP5BMA.png)
 
 Go to the tab on the right called _Object Data_, find the _Vertex Colors_ list there and delete everything (select an item from the list and click on the "-" button).
 
-![Delete all vertex coolors](https://imgur.com/4K8S8RR)
+![Delete all vertex coolors](https://imgur.com/4K8S8RR.png)
 
 _You must have a clean list._
 
@@ -26,25 +26,40 @@ Add to this list two items.
 
 **Tip:** The first item - daylight, the second item - night lighting.
 
-![Item list](https://imgur.com/R4UtDTF)
+![Item list](https://imgur.com/R4UtDTF.png)
 
 ### Daylight
 
 Select the first item and go to _Vertex Paint_ mode.
 
-![Go to Vertex Paint mode](https://imgur.com/LMjqzIm)
+![Go to Vertex Paint mode](https://imgur.com/LMjqzIm.png)
 
 Go to face selection mode.
-![Go to face selection mode](https://imgur.com/gkopCBt)
+
+![Go to face selection mode](https://imgur.com/gkopCBt.png)
 
 Select all faces (key **A**)
 
 Choose the color to the faces.
 
-![Select color](https://imgur.com/PfeAdRp)
+![Select color](https://imgur.com/PfeAdRp.png)
 
-![Color circle](https://imgur.com/NQvkBYI)
+![Color circle](https://imgur.com/NQvkBYI.png)
 
 Now, in the sense of brightness (right column), select a darker shade of white (choose to your taste).
 
-![Select dark shade](https://imgur.com/V3BzMEY)
+![Select dark shade](https://imgur.com/V3BzMEY.png)
+
+Now press the “Shift + K” hotkey (_Paint → Set Vertex Color_) and this color is applied to the selected faces.
+
+Now we need to bake the color to texture, this business function is engaged **Bake** (Render tab).
+
+**Note:** This function supports only the internal engine **Cycles**, so we need to change the type of **Render Engine** with **Evee** on **Cycles**.
+
+![Evee -> Cycles](https://imgur.com/QiINSAX.png)
+
+![Render Type -> Cycles](https://imgur.com/EImR3CD.png)
+
+Now scroll to the bottom of the list, and find there **Bake**. In parameter Bake Type select the type **Diffuse**, and only include the **Color** button.
+
+![Bake parametrs](https://imgur.com/RoZ3V1g.png)
