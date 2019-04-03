@@ -1,9 +1,9 @@
 # Introduction
-We need to use _Vertex Colors_, the program will apply to the vertices\faces of the desired color.
+To create a Static Prelight, we need to use _Vertex Colors_. the program will apply the desired color to the vertices/faces.
 
-To find a list with vertices recorded in the color model, go to the _Object Data_ tab, which is located on the right side of the working window, and scrolling a little below you will find a list with recorded _vertex colors_.
+To find a list of vertices recorded in the color model, go to the _Object Data_ tab, which is located on the right side of the working window, and after scrolling a little below you will find a list with recorded _vertex colors_.
 
-Here the colors of the object's vertices are saved (“+” creates; “-” deletes):
+Here, the colors of the object's vertices are saved (“+” creates; “-” deletes):
 1. Day light.
 2. Night light.
 
@@ -22,7 +22,7 @@ Go to the tab on the right called _Object Data_, find the _Vertex Colors_ list t
 
 _You must have a clean list._
 
-Add to this list two items.
+Add two items to this list.
 
 **Tip:** The first item - daylight, the second item - night lighting.
 
@@ -40,7 +40,7 @@ Go to face selection mode.
 
 Select all faces (key **A**).
 
-Choose the color to the faces.
+Choose the color for the faces.
 
 ![Select color](https://imgur.com/PfeAdRp.png)
 
@@ -50,9 +50,9 @@ Now, in the sense of brightness (right column), select a darker shade of white (
 
 ![Select dark shade](https://imgur.com/V3BzMEY.png)
 
-Now press the “Shift + K” hotkey (_Paint → Set Vertex Color_) and this color is applied to the selected faces.
+Now press the “Shift + K” hotkey (_Paint → Set Vertex Color_) and this color will be applied to the selected faces.
 
-Now we need to bake the color to texture, this business function is engaged **Bake** (Render tab).
+Now we need to bake the color to a texture, this is done by a function called **Bake** which can be found in the Render tab.
 
 **Note:** This function supports only the internal engine **Cycles**, so we need to change the type of **Render Engine** with **Evee** on **Cycles**.
 
