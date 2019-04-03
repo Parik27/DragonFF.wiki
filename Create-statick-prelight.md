@@ -83,3 +83,13 @@ I will paint the object in a darker color so that the object does not glow at ni
 Bake the textures in the same way as I showed above.
 
 After baking, you can export the model in the **.dff** format `File → Export → DragonFF DFF (.dff))` .
+
+# Test in the game
+
+Daytime
+
+![Daytime object](https://imgur.com/xYtaEgf.png)
+
+Night time
+
+![Night time object](https://imgur.com/rhiyvZg.png)
