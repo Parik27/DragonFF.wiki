@@ -1,4 +1,4 @@
-In Beta 0.3, the Mesh Export options were introduced. This page will help explain what each of the options change, and how to change them.
+In Alpha 0.3, the Mesh Export options were introduced. This page will help explain what each of the options change, and how to change them.
 
 # Location
 
