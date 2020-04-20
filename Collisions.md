@@ -7,8 +7,6 @@ Collision Files that are embedded inside a DFF file will be automatically loaded
 
 # Exporting
 
-Only exporting collision files embedded inside DFF files are supported. 
-
 ## Exported Objects
 
 Objects you want to be exported should have the object type **"Collision Object"** or "Shadow Mesh"
