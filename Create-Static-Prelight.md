@@ -52,21 +52,7 @@ Now, in the sense of brightness (right column), select a darker shade of white (
 
 Now press the “Shift + K” hotkey (_Paint → Set Vertex Color_) and this color will be applied to the selected faces.
 
-Now we need to bake the color to a texture, this is done by a function called **Bake** which can be found in the Render tab.
 
-**Note:** This function supports only the internal engine **Cycles**, so we need to change the type of **Render Engine** with **Evee** on **Cycles**.
-
-![Evee -> Cycles](https://imgur.com/QiINSAX.png)
-
-![Render Type -> Cycles](https://imgur.com/EImR3CD.png)
-
-Now scroll to the bottom of the list, and find there **Bake**. In parameter Bake Type select the type **Diffuse**, and only include the **Color** button.
-
-![Bake parametrs](https://imgur.com/RoZ3V1g.png)
-
-Click on the **Bake** button. After the procedure, our textures will be baked and recorded in the color map of the vertices.
-
-![](https://imgur.com/IYuwTo3.png)
 
 ### Nightlight
 
