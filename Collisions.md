@@ -7,7 +7,7 @@ Collision files that are embedded inside a DFF file will be automatically loaded
 
 ## Map Collisions
 
-The map importer can automatically import and position collisions for map objects. See the [Map Importer](/[Map-Importer](wiki/Map-Importer)) section for more information.
+The map importer can automatically import and position collisions for map objects. See the [[Map Importer|Map-Importer]] section for more information.
 
 # Exporting
 
