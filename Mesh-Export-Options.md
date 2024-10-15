@@ -4,15 +4,9 @@ In Alpha 0.3, the Mesh Export options were introduced. This page will help expla
 
 These options can be accessed by selecting a mesh object and going to the Object > DragonFF - Export Object menu.
 
-[![Object > DragonFF - Export Object](https://i.imgur.com/BA166ut.png)](https://i.imgur.com/BA166ut.png)
+[![Object > DragonFF - Export Object](https://i.imgur.com/Vd2e8Vo.png)](https://i.imgur.com/Vd2e8Vo.png)
 
 # Options
-
-## Pipeline
-
-A mesh's pipeline decides how the engine will draw the object, i.e what settings it will choose, whether it will have dynamic lighting or static lighting using vertex colours.
-
-You can read more about pipelines [https://gtamods.com/wiki/Pipeline_Set_(RW_Section)](here)
 
 ## Export Normals
 
@@ -40,6 +34,14 @@ Disable this option when:
 * You want to keep the size of your exported model low.
 * You have a simple model with very few materials.
 
+## Use Triangle Strip
+
+Use Triangle Strip instead of Triangle List for Bin Mesh PLG. Enabling this option can reduce the size of the exported file.
+
+## Export As Frame
+
+This option allows to export the object as a [frame](https://gtamods.com/wiki/Frame_List_(RW_Section)) with [atomic](https://gtamods.com/wiki/Atomic_(RW_Section)). In most cases this option should be enabled, except for skinned meshes where the atomic is assigned to the parent object (armature).
+
 ## Export Vertex Colours
 
 This option decides which vertex colours you want to export. This option is only present for convenience, as you can just as easily delete a vertex group from the vertex group options. If you disable either of the Day/Night Vertex Colours option, the object will not have any static lighting during the day or night depending on the option you selected.
@@ -59,3 +61,15 @@ You might want to enable this option when
 
 You might want to disable this option when
 * You're debugging your model.
+
+## Pipeline
+
+A mesh's pipeline decides how the engine will draw the object, i.e what settings it will choose, whether it will have dynamic lighting or static lighting using vertex colours.
+
+You can read more about pipelines [here](https://gtamods.com/wiki/Pipeline_Set_(RW_Section))
+
+## Right To Render
+
+Right To Render value. Affects only for skinned objects. In GTA The default value is "1".
+
+About this section [here](https://gtamods.com/wiki/Right_To_Render_(RW_Section)) 
