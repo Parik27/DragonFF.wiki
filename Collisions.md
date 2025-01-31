@@ -54,3 +54,13 @@ Objects that have been imported and then modified would of course need their fac
 
 ![image](https://github.com/user-attachments/assets/09e0bc72-be8e-4948-9fdc-93b180800e2f)
 
+## Bounds
+
+You can edit collision bounds in the Collection Properties panel.
+
+![image](https://github.com/user-attachments/assets/1b6bb219-d879-4e02-9523-c4903ee5c09f)
+
+By default, bounds are generated automatically based on collisions in the collection when the **Auto Bounds** option is enabled. To manually edit bounds, you need to disable this option. Collections that don't contain collision objects will not be exported if **Auto Bounds** is enabled.
+
+To display bounds in the Viewport, enable the **Display Bounds** option.
+
