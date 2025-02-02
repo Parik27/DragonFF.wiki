@@ -18,3 +18,4 @@ The DFF Import menu can be found under `File > Import > DragonFF DFF (.dff)`.
 | Use Edge Split | Boolean | Add Edge Split modifier to mesh objects |
 | Import Custom Normals | Boolean | Use normals of the original model |
 | Group Similar Materials | Boolean | Do not create new materials if equal materials exist |
+| Materials Naming | Enumeration | How to name materials. Use the object name and material properties, or the name of the first texture |
