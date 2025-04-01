@@ -33,14 +33,15 @@ This will export each nested collection within as a separate collision definitio
 
 ## Materials
 
-![](https://i.imgur.com/wGFMCGV.png) ![](https://i.imgur.com/0OsXe8R.png)
+![](https://i.imgur.com/f9UDeeL.png) ![](https://i.imgur.com/u5dENhg.png)
 
 Each material of a collision mesh will have the above properties. The properties are available in Materials for a mesh and Object in an empty.
 
 - **Material** - The ID of the material. Affects particles/sounds. [List of materials](http://ce2.steve-m.com/materials.ini)
 - **Flags** - The flags of the material. Affects the affected parts (Example: The sphere causes the door_lf to be damaged when  it collides).
 - **Brightness**
-- **Light**
+- **Day Light** - The brightness of dynamic objects like cars and peds that come in contact with the surface during the day.
+- **Night Light** - The brightness of dynamic objects like cars and peds that come in contact with the surface during the night.
 
 ## Face Groups
 
