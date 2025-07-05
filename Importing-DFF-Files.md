@@ -1,17 +1,23 @@
 ## Location
 
-The DFF Import menu can be found under `File > Import > DragonFF DFF (.dff)`.
+The DFF Import menu can be found under `File > Import > DragonFF DFF (.dff, .txd, .col)`.
 
 [![File > Import > DragonFF DFF (.dff)](https://i.imgur.com/RPyDaSFm.png)](https://i.imgur.com/RPyDaSF.png)
 
-## Import Options
+You can import multiple DFF, TXD, and COL by selecting the files you need.
+
+## TXD Import Options
 
 | Option | Type | Description |
 | --- | --- | --- |
-| Load TXD File | Boolean | The script will attempt to load from a texture |
-| Skip Mipmaps (TXD) | Boolean | Do not load mipmaps from TXD file |
-| Pack Images (TXD) | Boolean | Pack images as embedded data into the .blend file |
-| File name (TXD) | String | File name used for importing the TXD file. Leave blank if TXD name is same as DFF name |
+| Skip Mipmaps | Boolean | Do not load mipmaps from TXD file |
+| Pack Images | Boolean | Pack images as embedded data into the .blend file |
+| Apply To Objects | Boolean | Apply to objects with missing textures in the scene |
+
+## DFF Import Options
+
+| Option | Type | Description |
+| --- | --- | --- |
 | Connect Bones | Boolean | Bones will be connected with one another (useful for animation and IK setup) |
 | Image extension | Enumeration | The script will search for textures in this extension. If set to "NONE" the script will neither search for textures, nor add a placeholder |
 | Read Material Split | Boolean | Whether to read material split for loading triangles |
