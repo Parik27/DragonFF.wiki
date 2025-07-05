@@ -27,6 +27,6 @@ For convenience, there are certain exceptions to the above method. Suppose you c
 
 <b>To address this issue, the label name is not used if it is not a substring of the image name.<b>
 
-So, if you have `test.png` selected as the image, and the original texture name was `vehiclegrunge256`, `test` will be used as the texture name as `test` is not a part of `vehiclegrunge256.
+So, if you have `test.png` selected as the image, and the original texture name was `vehiclegrunge256`, `test` will be used as the texture name as `test` is not a part of `vehiclegrunge256`.
 
 You **will** have to change the label in case the new image name is `vehicle`, and the original texture name was `vehiclegrunge256` as now, `vehicle` is a part of the label.
