@@ -23,10 +23,6 @@
 
 ![2](https://github.com/user-attachments/assets/cffa901f-99da-4c49-9eec-6362c05fc324)
 
-**Note:**
-* Only Location and Scale fields can be animated.
-* The Z-axis is ignored.
-
 # Create Keyframes for UV Movement
 1. Switch to the **Timeline** or **Action Editor**.
 2. Select the `Mapping` node.
@@ -35,4 +31,7 @@
 
 ![3](https://github.com/user-attachments/assets/6950793f-c6f8-4ae2-9232-a10a03299e5a)
 
-**Important:** only `Linear` and `Constant` interpolations are allowed.
+**Important:**
+* Only `Location` and `Scale` fields can be animated.
+* Only `Linear` and `Constant` interpolations are allowed.
+* The Z-axis is ignored.
