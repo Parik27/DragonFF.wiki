@@ -72,4 +72,10 @@ You can read more about pipelines [here](https://gtamods.com/wiki/Pipeline_Set_(
 
 Right To Render value. Affects only for skinned objects. In GTA The default value is "1".
 
-About this section [here](https://gtamods.com/wiki/Right_To_Render_(RW_Section)) 
+About this section [here](https://gtamods.com/wiki/Right_To_Render_(RW_Section))
+
+## SkyGFX
+
+This option enables SkyGFX (Wind Shader) flag. Vertex Colours Required.
+
+
