@@ -1,5 +1,6 @@
 This page will provide some examples of how to work with a particular DragonFF tool.
 <h2>Creating the "pulsation" effect on the marker.</h2>
+Note! All images can be viewed in their original resolution using RMB > Open in new tab
 <hr></hr>
 <p>In this tutorial we will look at how to create a "pulsation" effect on a marker.</p>
 <img src="https://psv4.userapi.com/s/v1/d2/_jx7eRRJ5g-FYnkJN1F9u169RAY4oze6Yj583xIt4eKZxqTC522t4RA03SynTStK0aRbZfa1-GbVEQ9uRoKj3zTUs1opa_Ilp3amFp6cOaBejr15_IsoXHqLRGth1nDOUpgoujHFCGXI/pulse_tutorial_example_1_github.gif?dl=1" alt "Example 1" height="372px" width="448px">
