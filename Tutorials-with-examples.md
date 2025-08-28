@@ -1,6 +1,4 @@
 This page will provide some examples of how to work with a particular DragonFF tool.
-
-# The "pulsation" effect on the marker
 <h2>Creating the "pulsation" effect on the marker.</h2>
 <hr></hr>
 <p>In this tutorial we will look at how to create a "pulsation" effect on a marker.</p>
