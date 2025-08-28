@@ -2,7 +2,7 @@ This page will provide some examples of how to work with a particular DragonFF t
 <h2>Creating the "pulsation" effect on the marker.</h2>
 <hr></hr>
 <p>In this tutorial we will look at how to create a "pulsation" effect on a marker.</p>
-<img src="https://psv4.userapi.com/s/v1/d2/z-J6_WQgMepcm3idh0s3C-sikt14pGRu0CMC9j1y_uuuRR0ycNeBvKzLmLb60mfM7SIMIxXpRlpfZq1295ntToE22zDM_oDvAEJhkQ2aUugDDzk6mGCt73rOaz9uc3NN47BEvgx6WeBT/pulse_marker_tutorial_example_1.gif?dl=1" alt "Example 1" height="372px" width="448px">
+<img src="https://psv4.userapi.com/s/v1/d2/_jx7eRRJ5g-FYnkJN1F9u169RAY4oze6Yj583xIt4eKZxqTC522t4RA03SynTStK0aRbZfa1-GbVEQ9uRoKj3zTUs1opa_Ilp3amFp6cOaBejr15_IsoXHqLRGth1nDOUpgoujHFCGXI/pulse_tutorial_example_1_github.gif?dl=1" alt "Example 1" height="372px" width="448px">
 <img src="https://psv4.userapi.com/s/v1/d2/btACQFzrs2z9_rWjNriSPSepUPxP45ZMe5HQjOza9QeosRXHakHyp5wx5lAP_lN1lOMjj6rUGho1DsMOAH4mVBqut6iPofY4J-xGRvvB2Hqa7AKoRZu06KXimN-iVpVUwmvU_mBKTLJu/pusle_marker_tutuorial_example_2.gif?dl=1" alt "Example 2" height="372px" width="448px">
 <hr></hr>
 <details>
