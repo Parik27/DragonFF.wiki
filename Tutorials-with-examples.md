@@ -55,7 +55,7 @@ And at the end, do the same as in point 4 of the first example. To consolidate t
 file <a href="https://psv4.userapi.com/s/v1/d2/PPjp1O70wgSKH8I-PELyyA0TlH71QPpl74Q50_ZuAjk1t6wGEIffVWI9im72ZICXTrzfZk2itf51Tp6ac_kqsfgK2Bm_eQ_Yf0_k8VZchAi8_wAW_3BYTLFygObkuw69YS--x0MGSSPv/pulse_tutorial_cylinder_example_2.zip?dl=1">DFF</a> given in the second example, for personal review.
 </ul></details></details>
 <h2>Opening doors on a vehicle in a scissors/butterfly style</h2>
-<h4>Note! All images can be viewed in their original resolution using RMB > Open in new tab</h4>
+Note! All images can be viewed in their original resolution using RMB > Open in new tab
 <hr></hr>
 <p>In this example, we will create a "Scissor" and "Butterfly" style door opening on a vehicle.</p>
 <img src="https://psv4.userapi.com/s/v1/d2/7Z25qKqmaP8Afkr1mZpocYJ2e7pMIwU42EQsQJT8OclMM_JJTXCAiDfRcYV_2eWX5QWNUTsE1cJJ53I0M8dG_D5BXf7rG21nhntx3BmyMQI0OOe5f2C_ck-8CNSLMAwKKLn-IxLN3xNU/scissor_example.gif?dl=1" alt "Scissor" height="372px" width="448px">
