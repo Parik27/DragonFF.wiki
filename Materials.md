@@ -127,6 +127,17 @@ Extends the enviroment map effect with new parameters.
 
 --------------------------------------------------------------------------------------------------------------------------------
 
+# Compatibility table
+
+| Effect         | Bump Map | Enviroment Map | Dual Texture | UV Animation |
+|----------------|----------|----------------|--------------|--------------|
+| Bump Map       |          | **+**          | **-**        | **-**        |
+| Enviroment Map | **+**    |                | **-**        | **-**        |
+| Dual Texture   | **-**    | **-**          |              | **+**        |
+| UV Animation   | **-**    | **-**          | **+**        |              |
+
+--------------------------------------------------------------------------------------------------------------------------------
+
 # Enums
 
 ## Filtering Modes
@@ -160,8 +171,9 @@ Nearest, Linear
 <details><summary>Image</summary>
 Wrap, Mirror, Clamp, Border
 
-![](https://i.imgur.com/5bnjElb.png)
+![](<img width="2050" height="520" alt="image" src="https://github.com/user-attachments/assets/e0d6818d-8194-4345-9e35-25ff20b7c1ae" />)
 </details>
+
 
 --------------------------------------------------------------------------------------------------------------------------------
 
