@@ -171,7 +171,7 @@ Nearest, Linear
 <details><summary>Image</summary>
 Wrap, Mirror, Clamp, Border
 
-![](<img width="2050" height="520" alt="image" src="https://github.com/user-attachments/assets/e0d6818d-8194-4345-9e35-25ff20b7c1ae" />)
+![](https://github.com/user-attachments/assets/e0d6818d-8194-4345-9e35-25ff20b7c1ae)
 </details>
 
 
