@@ -154,8 +154,7 @@ Extends the enviroment map effect with new parameters.
 <details><summary>Image</summary>
 Nearest, Linear
 
-![](https://github.com/user-attachments/assets/870b8a9c-1377-492b-a505-67da3b760380>
-)
+![](https://github.com/user-attachments/assets/870b8a9c-1377-492b-a505-67da3b760380)
 </details>
 
 --------------------------------------------------------------------------------------------------------------------------------
