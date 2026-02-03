@@ -39,10 +39,9 @@ Creates the illusion of a bumpy surface by overlaying a bump map that perturbs l
 | Use Diffuse Alpha | Uses the alpha channel of the diffuse texture as a bump map |
 
 **Notes**  
-- The bump texture does not support DXT compression when using a separate texture
+- Does not support compression and mipmaps unless diffuse alpha is used
 - You can not have a bump effect and transparency on the same material
 - For the best efficiency use LUM raster format for the bump texture
-- Use the alpha channel of the diffuse texture if you want to use compression
 
 --------------------------------------------------------------------------------------------------------------------------------
 
