@@ -154,7 +154,8 @@ Extends the enviroment map effect with new parameters.
 <details><summary>Image</summary>
 Nearest, Linear
 
-![](https://i.imgur.com/3jm9Z02.png)
+![](https://github.com/user-attachments/assets/870b8a9c-1377-492b-a505-67da3b760380>
+)
 </details>
 
 --------------------------------------------------------------------------------------------------------------------------------
@@ -198,7 +199,7 @@ Wrap, Mirror, Clamp, Border
 <details><summary>Image</summary>
 SRC (B -> T) DST (L -> R)
 
-![](https://i.imgur.com/GZzWqau.jpeg)
+![](https://github.com/user-attachments/assets/220abc4f-6239-420a-a0fc-82d992b5ac95)
 </details>
 
 --------------------------------------------------------------------------------------------------------------------------------
