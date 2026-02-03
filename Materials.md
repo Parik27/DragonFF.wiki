@@ -1,88 +1,192 @@
-## Location
+# Material Options
 
-Material settings can be accessed from the Material pane in Properties. The properties window is usually located towards the right of the screen.
+**Properties**
+| Name     | Description                                    |
+|----------|------------------------------------------------|
+| Color    | The color of the material or texture tint      |
+| Ambient  | How much ambient lighting affects the material |
+| Specular | The intensity of specular highlights           |
+| Diffuse  | How much dynamic lights affect the material    |
 
-The Renderware/GTA specific material settings can be found in `DragonFF - Export Material` panel under the Material Settings, mentioned earlier.
+**Notes**
+- In order for the material color to work, the 'Modulate Material Color' option needs to be enabled
 
-[![Materials Panel](https://i.imgur.com/WCVxclbm.png)](https://i.imgur.com/WCVxclb.png)
+--------------------------------------------------------------------------------------------------------------------------------
 
-## Properties
+# Texture Options
 
-### Ambient Shading
+**Properties**
+| Name      | Description                       |
+|-----------|-----------------------------------|
+| Filtering | Diffuse texture filtering type    |
+| Adressing | Diffuse texture uv adressing type |
 
-As the lack of Ambient property in Principled BSDF, in Blender 2.8 version of the script, Ambient property of the material is stored in custom properties in DragonFF panel in Materials Settings. This value controls the lighting of the material under normal conditions.
+**Notes**
+- This can also be set in of the TXD file and will override the model properties
 
-### Bump Map
+--------------------------------------------------------------------------------------------------------------------------------
 
-To export Bump Map, check the `Bump Map` option in Custom Properties. (see below)
+# Material Effects
 
-Most of the bump map settings are specified under Surface panel in Materials tab. It is recommended that you use the `Shader Editor` for creating the Bump Map, but the Surface panel will suffice for normal editing.
+## Bump Mapping
+Creates the illusion of a bumpy surface by overlaying a bump map that perturbs lighting.
 
-Scrolling down in the materials pane a little, under `Transmission Roughness` you will find the Normal property of a material. Upon expanding, properties of the Bump map will appear.
+**Properties**
+| Name              | Description                                                 |
+|-------------------|-------------------------------------------------------------|
+| Texture           | Grayscale image that defines the bump height                |
+| Strenght          | Multiplies the strenght of the effect                       |
+| Use Diffuse Alpha | Uses the alpha channel of the diffuse texture as a bump map |
 
-![Bump Map Settings](https://i.imgur.com/X5cMSht.png)
+**Notes**  
+- The bump texture does not support DXT compression when using a separate texture
+- You can not have a bump effect and transparency on the same material
+- For the best efficiency use LUM raster format for the bump texture
+- Use the alpha channel of the diffuse texture if you want to use compression
 
-The properties exported and read by the script are listed below.
+--------------------------------------------------------------------------------------------------------------------------------
 
-| Property | Description |
-| --- | --- |
-| Strength | Intensity of the Bump Map |
-| Color | The texture of the Bump Map. You will have to expand this if you want to edit the texture. Only the texture will be exported, diffuse colors are not supported. |
+## Environment Mapping
+Simulates reflective surfaces by projecting an environment image onto the material.
 
-**Custom Properties**
+**Properties**
+| Name                  | Description                                             |
+|-----------------------|---------------------------------------------------------|
+| Texture               | An image that will get projected onto the surface       |
+| Coefficient           | The intensity of the reflexion texture                  |
+| Use Framebuffer Alpha | Uses the alpha channel of the diffuse texture as a mask |
 
-Under `DragonFF - Export Material`, you'll find additional properties to set for Bump Mapping. You can enable or disable exporting of the Bump Map, by checking the bump map option in these properties.
+**Notes**   
+- Using a high coefficient can result in an emissive effect
+- Can be combined with bump maps to get the mask effect without the transparency
 
-![Bump Map properties](https://i.imgur.com/KA89Vui.png)
 
-If `Bump Map` is checked, additional properties will appear for Bump Mapping. Their purpose is listed below
+--------------------------------------------------------------------------------------------------------------------------------
 
-| Property | Description |
-| --- | --- |
-| Diffuse Texture | This texture overrides the default texture for the material |
+## Dual Texture
+Overlays a second texture over the diffuse texture with custom blending.
 
-### Environment Map
+**Properties**
+| Name     | Description                                                |
+|----------|------------------------------------------------------------|
+| Texture  | Texture to overlay over the diffuse texture                |
+| Blending | Blending mode for the second texture and framebuffer color |
 
-The settings for `Environment Map` are under `DragonFF - Export Material` panel. To enable the export of Environment Map, check the `Environment Map` checkbox in the aforementioned panel. Additional Properties will appear when the checkbox is checked.
+**Notes**  
+- Can use the second uv map of the object in order to be used as a light map
 
-![Example of an Environment Map settings from a SA model](https://i.imgur.com/F5VhbwN.png)
+--------------------------------------------------------------------------------------------------------------------------------
 
-| Property | Description |
-| --- | --- |
-| Texture | The texture used by the reflection map. This is unused in PC version of SA |
-| Coefficient | Coefficient of the Environment map. |
-| Use FB Alpha | When checked, the reflection map uses Framebuffer Alpha |
+## UV Animation
+Applies a custom transformation to the uv map of the object that results in an animated texture effect.
 
-### Reflection Material
+**Properties**
+| Name            | Description                                             |
+|-----------------|---------------------------------------------------------|
+| Name            | The name of the animation                               |
+| Force Dual Pass | Forces blending modes when combined with a dual texture |
 
-San Andreas uses this custom property to create reflection in their vehicles. The settings for this material is under `DragonFF - Export Material` panel.
+**Notes**  
+- Only supports position and scale transformations
 
-![Example of Environment Material settings](https://i.imgur.com/dOn0sPF.png)
+--------------------------------------------------------------------------------------------------------------------------------
 
-| Property | Description |
-| --- | --- |
-| Scale | The next two sliders specify scale of the reflection in X and Y axis respectively |
-| Offset | The next two sliders specify offset of the reflection in X and Y axis respectively |
-| Intensity | Defines how strong the reflection will be |
+# Rocktar Extensions
 
-### Specular Material
+## Specular Material
+Adds a fake light reflection on surfaces to simulate a metallic material.
 
-Specular Material in San Andreas is used for the effect of sun or other lights shining on a vehicle or an object. The settings for this material is under `DragonFF - Export Material` panel.
+**Properties**
 
-![Example of Specularity Material](https://i.imgur.com/urqv3GP.png)
+| Name    | Description                                   |
+|---------|-----------------------------------------------|
+| Texture | The texture used for the specular highlight   |
+| Level   | The intensity level of the specular highlight |
 
-| Property | Description |
-| --- | --- |
-| Level | How much the shininess of the light will be. |
-| Texture | Unused on PC and XBox. Used an a second reflection map in PS2 (probably also in Skygfx) |
+**Notes**  
+- This effect is primarily used on vehicles
 
-### Other Properties
+--------------------------------------------------------------------------------------------------------------------------------
 
-The following properties under the Surface panel are exported.
+## Reflection Material
+Extends the enviroment map effect with new parameters.
 
-| Property | Description |
-| --- | --- |
-| Base Color | Only if a texture is present. Texture name is exported in that case |
-| Specular | Specular intensity of the material |
-| Roughness | Roughness of the material (opposite of Specularity)
+**Properties**
 
+| Name      | Description                                             |
+|-----------|---------------------------------------------------------|
+| Scale     | Controls the scale of the enviroment texture            |
+| Offset    | Controls the offset of the enviroment texture           |
+| Intensity | Forces blending modes when combined with a dual texture |
+
+**Notes**
+- This effect is primarily used on vehicles
+- Requires the enviroment map material effect to be enabled
+- Supports both camera reflections and wave reflections
+- If the texture name starts with an 'x' it use the latter
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+# Enums
+
+## Filtering Modes
+
+| Name                |
+|---------------------|
+| `Nearest`           |
+| `Linear`            |
+| `Mip Nearest`       |
+| `Mip Linear`        |
+| `Linear Mip Nearest`|
+| `Linear Mip Linear` |
+
+<details><summary>Image</summary>
+Nearest, Linear
+
+![](https://i.imgur.com/3jm9Z02.png)
+</details>
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+## Addressing Modes
+
+| Name     |
+|----------|
+| `Wrap`   |
+| `Mirror` |
+| `Clamp`  |
+| `Border` |
+
+<details><summary>Image</summary>
+Wrap, Mirror, Clamp, Border
+
+![](https://i.imgur.com/5bnjElb.png)
+</details>
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+## Blending Modes
+
+| Name            | R    | G    | B    | A    |
+|-----------------|------|------|------|------|
+| `Zero`          | 0    | 0    | 0    | 0    |
+| `One`           | 1    | 1    | 1    | 1    |
+| `Src Color`     | Rs   | Gs   | Bs   | As   |
+| `Inv Src Color` | 1-Rs | 1-Gs | 1-Bs | 1-As |
+| `Src Alpha`     | As   | As   | As   | As   |
+| `Inv Src Alpha` | 1-As | 1-As | 1-As | 1-As |
+| `Dst Alpha`     | Ad   | Ad   | Ad   | Ad   |
+| `Inv Dst Alpha` | 1-Ad | 1-Ad | 1-Ad | 1-Ad |
+| `Dst Color`     | Rd   | Gd   | Bd   | Ad   |
+| `Inv Dst Color` | 1-Rd | 1-Gd | 1-Bd | 1-Ad |
+| `Src Alpha Sat` | f    | f    | f    | 1    |
+
+- f = min(As, 1-Ad)
+
+<details><summary>Image</summary>
+SRC (B -> T) DST (L -> R)
+
+![](https://i.imgur.com/GZzWqau.jpeg)
+</details>
+
+--------------------------------------------------------------------------------------------------------------------------------
