@@ -1,28 +1,19 @@
-# Material Options
+# Material Properties
 
 **Properties**
-| Name     | Description                                    |
-|----------|------------------------------------------------|
-| Color    | The color of the material or texture tint      |
-| Ambient  | How much ambient lighting affects the material |
-| Specular | The intensity of specular highlights           |
-| Diffuse  | How much dynamic lights affect the material    |
+| Name      | Description                                    |
+|-----------|------------------------------------------------|
+| Color     | The color of the material or texture tint      |
+| Ambient   | How much ambient lighting affects the material |
+| Specular  | The intensity of specular highlights           |
+| Diffuse   | How much dynamic lights affect the material    |
+| Texture   | The texture of the material                    |
+| Filtering | The filtering type of the texture              |
+| Adressing | The uv adressing modes of the texture          |
 
 **Notes**
 - In order for the material color to work, the 'Modulate Material Color' option needs to be enabled
-
---------------------------------------------------------------------------------------------------------------------------------
-
-# Texture Options
-
-**Properties**
-| Name      | Description                       |
-|-----------|-----------------------------------|
-| Filtering | Diffuse texture filtering type    |
-| Adressing | Diffuse texture uv adressing type |
-
-**Notes**
-- This can also be set in of the TXD file and will override the model properties
+- Filtering and uv adressing modes from the TXD usually override the ones set in the model
 
 --------------------------------------------------------------------------------------------------------------------------------
 
