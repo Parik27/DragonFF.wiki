@@ -7,8 +7,8 @@
 | Ambient   | How much ambient lighting affects the material |
 | Specular  | The intensity of specular highlights           |
 | Diffuse   | How much dynamic lights affect the material    |
-| Texture   | The texture of the material                    |
-| Filtering | The filtering type of the texture              |
+| Texture   | The diffuse texture of the material            |
+| Filtering | The filtering type to use on the texture       |
 | Adressing | The uv adressing modes of the texture          |
 
 **Notes**
