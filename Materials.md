@@ -14,6 +14,7 @@
 **Notes**
 - In order for the material color to work, the 'Modulate Material Color' option needs to be enabled
 - Filtering and uv adressing modes from the TXD usually override the ones set in the model
+- The small drop down menu next to the color has quick presets for features such as lights
 
 --------------------------------------------------------------------------------------------------------------------------------
 
